@@ -1,0 +1,50 @@
+{
+  "comparable_repos": [
+    {
+      "created_at": "2026-05-06T05:10:29Z",
+      "description": "A test runner for agentskills.io-style AI agent skills",
+      "forks": 30,
+      "language": "TypeScript",
+      "name": "darkrishabh/agent-skills-eval",
+      "stars": 592,
+      "stars_today": 0,
+      "updated_at": "2026-06-16T13:54:14Z",
+      "url": "https://github.com/darkrishabh/agent-skills-eval"
+    },
+    {
+      "created_at": "2026-02-11T14:10:03Z",
+      "description": "",
+      "forks": 0,
+      "language": "JavaScript",
+      "name": "caohaotiantian/agent-skills-eval",
+      "stars": 8,
+      "stars_today": 0,
+      "updated_at": "2026-06-11T08:55:59Z",
+      "url": "https://github.com/caohaotiantian/agent-skills-eval"
+    },
+    {
+      "created_at": "2026-04-16T21:50:34Z",
+      "description": "agents-skill-eval.com ",
+      "forks": 1,
+      "language": "Python",
+      "name": "sasa-fajkovic/agents-skill-eval",
+      "stars": 4,
+      "stars_today": 0,
+      "updated_at": "2026-06-09T02:32:36Z",
+      "url": "https://github.com/sasa-fajkovic/agents-skill-eval"
+    }
+  ],
+  "launch_angle": "publish an initial leaderboard with methodology",
+  "one_day_mvp": "YAML/JSON task fixtures, paired runs, transcript diffing, pass/fail metrics, and a Markdown report.; small benchmark set, scorer, reproducible baseline report.",
+  "opportunity_score": 50.0,
+  "parent_idea": "SkillBench",
+  "promise": "A zero-dependency harness that runs held-out coding tasks with and without a skill file, then reports behavior deltas and variance. Packaged as a benchmark so users can adopt it quickly.",
+  "publish_gate": "must include held-out tasks and anti-overfitting notes",
+  "rank": 4,
+  "repo_shape": "Benchmark",
+  "slug": "skillbench-benchmark",
+  "theme": "Agent skill observability and regression testing",
+  "title": "SkillBench Benchmark",
+  "validation_query": "agent skills eval",
+  "why_now": "Skill repos are getting daily attention, but the ecosystem has almost no proof that skills improve agent behavior."
+}

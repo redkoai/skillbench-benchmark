@@ -1,0 +1,12 @@
+[project]
+name = "skillbench-benchmark"
+version = "0.1.0"
+description = "A zero-dependency harness that runs held-out coding tasks with and without a skill file, then reports behavior deltas and variance. Packaged as a benchmark so users can adopt it qu"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+skillbench-benchmark = "skillbench_benchmark.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
